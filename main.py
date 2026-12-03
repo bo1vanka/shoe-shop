@@ -1,6 +1,5 @@
-TITLE = "Магазин обуви"
-ERROR_QUANTITY = "Введите корректное количество"
-
+TITLE = "ShoeShop — каталог обуви"
+ERROR_QUANTITY = "Введите целое число больше нуля"
 
 def main():
     print(TITLE)
